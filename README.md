@@ -14,7 +14,7 @@ Hands-on portfolio of **ABAP CDS (Core Data Services)** built on a SAP S/4HANA 2
 | 2 | MM | Associations `[0..1]`, `EXTEND VIEW` with calculated fields | `ZI_CEG_PurchaseOrderItem`, `ZE_CEG_PurchaseOrderItem` | Completed |
 | 3 | FI | Access control (`DEFINE ROLE`), aggregation and currency annotations | `ZI_CEG_JournalEntryItem` + DCLS | Completed |
 | 4 | PS | `DEFINE HIERARCHY` (parent-child tree of WBS elements), self-association as hierarchy source | `ZI_CEG_WbsElementSource`, `ZH_CEG_WbsHierarchy` | Completed |
-| 5 | PP | Consumption view, UI annotations, unit conversion, OData exposure (3 ways) | `ZI_ProductionOrderItem`, `ZC_ProductionKPI`, `ZUI_PRODUCTION_KPI` | Planned |
+| 5 | PP | Interface and consumption views, UI annotations, unit conversion, OData V2 service (service definition + binding) | `ZI_CEG_ProductionOrderItem`, `ZC_CEG_ProductionKPI`, `ZUI_CEG_PRODUCTION_KPI` + `_O2` | Completed |
 
 Each exercise has a write-up in [`docs/`](docs/) with the objective, the objects created, a code walkthrough and the design decisions.
 
@@ -24,7 +24,7 @@ Each exercise has a write-up in [`docs/`](docs/) with the objective, the objects
 - ABAP Development Tools (Eclipse)
 - [abapGit](https://abapgit.org) for version control
 
-`@OData.publish: true` is used only in the classic-CDS variant of exercise 5, as the legacy approach, next to the Service Definition / Service Binding approach.
+Exercise 5 is exposed as an OData V2 service through a Service Definition and a Service Binding.
 
 ## Naming conventions
 
@@ -33,10 +33,10 @@ SAP VDM style with a `Z` prefix:
 | Prefix | Layer | Example |
 |---|---|---|
 | `ZI_` | Interface view (reusable data model) | `ZI_CEG_SalesOrderItem` |
-| `ZC_` | Consumption view (UI / service) | `ZC_ProductionKPI` |
+| `ZC_` | Consumption view (UI / service) | `ZC_CEG_ProductionKPI` |
 | `ZE_` | Extension view | `ZE_CEG_PurchaseOrderItem` |
 | `ZH_` | CDS hierarchy | `ZH_CEG_WbsHierarchy` |
-| `ZUI_` | Service definition / binding | `ZUI_PRODUCTION_KPI_O2` |
+| `ZUI_` | Service definition / binding | `ZUI_CEG_PRODUCTION_KPI_O2` |
 
 Elements are in CamelCase English (`SalesOrder`, `CustomerName`), associations start with an underscore (`_Customer`) and parameters with `p_` (`p_date_from`).
 
