@@ -10,7 +10,7 @@ Hands-on portfolio of **ABAP CDS (Core Data Services)** built on a SAP S/4HANA 2
 
 | # | Module | CDS concepts | Main objects | Status |
 |---|---|---|---|---|
-| 1 | SD | `JOIN` (inner / left outer), `WHERE`, `WITH PARAMETERS`, currency conversion | `ZI_Hello`, `ZI_SalesOrderItem` | Planned |
+| 1 | SD | `JOIN` (inner / left outer), `WHERE`, `WITH PARAMETERS`, currency conversion | `ZI_CEG_SalesOrderItem` | In progress |
 | 2 | MM | Associations `[0..1]`, `EXTEND VIEW` with calculated fields | `ZI_PurchaseOrderItem`, `ZE_PurchaseOrderItem` | Planned |
 | 3 | FI | Access control (`DEFINE ROLE`), aggregation and currency annotations | `ZI_JournalEntryItem` + DCLS | Planned |
 | 4 | PS · QM | `DEFINE HIERARCHY` (WBS tree), `DEFINE TABLE FUNCTION` + AMDP (SQLScript ranking) | `ZH_WbsHierarchy`, `ZTF_RejectionRanking`, `ZCL_AMDP_REJECTION_RANKING` | Planned |
