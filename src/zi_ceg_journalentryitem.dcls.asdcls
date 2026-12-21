@@ -1,0 +1,6 @@
+@EndUserText.label: 'Access by company code'
+@MappingRole: true
+define role ZI_CEG_JournalEntryItem {
+  grant select on ZI_CEG_JournalEntryItem
+    where ( CompanyCode ) = aspect pfcg_auth( F_BKPF_BUK, BUKRS, ACTVT = '03' );
+}
