@@ -1,0 +1,8 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "DDDDL_HIERARCHY",
+      "ZI_CEG_WBSELEMENTSOURCE"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "PRHI",
+      "PRPS"
+    ],
+    "ASSOCIATED": [
+      "ZI_CEG_WBSELEMENTSOURCE"
+    ]
+  }
+}
