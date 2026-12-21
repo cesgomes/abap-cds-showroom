@@ -1,0 +1,4 @@
+@EndUserText.label: 'Production KPI service'
+define service ZUI_CEG_PRODUCTION_KPI {
+  expose ZC_CEG_ProductionKPI as ProductionKPI;
+}
