@@ -2,9 +2,9 @@
 
 Hands-on portfolio of **ABAP CDS (Core Data Services)** built on a SAP S/4HANA 2023 system, using **standard SAP tables only**. Five exercises, each in a different SAP module, covering the main CDS concepts: joins and parameters, associations and extensions, access control, hierarchies and OData exposure.
 
-**Author:** Carlos Eduardo da Silva Gomes, Senior SAP ABAP Developer (20+ years) · [LinkedIn](https://www.linkedin.com/in/carlo-eduardo-gomes-5825b0ab)
+**Author:** Carlos Eduardo da Silva Gomes, Senior SAP ABAP Developer (20+ years) · [LinkedIn](https://www.linkedin.com/in/carlos-eduardo-gomes-5825b0ab)
 
-> **Status: work in progress.** The table below is updated as each exercise is activated and pushed.
+> **Status:** all five exercises are completed, activated and documented.
 
 ## Contents
 
